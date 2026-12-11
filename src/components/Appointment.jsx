@@ -9,7 +9,7 @@ function Appointment() {
         Upcoming Schedule
       </h3>
 
-      <div className="bg-[#182737] rounded-[15px] p-[17px_15px] text-white min-h-[122px]">
+      <div className="bg-[#2C87EA] rounded-[15px] p-[17px_15px] text-white min-h-[122px]">
 
         <div className="flex items-center gap-[9px]">
 
@@ -29,7 +29,7 @@ function Appointment() {
             </p>
           </div>
 
-          <button className="ml-auto border-0 bg-white text-[#182737] rounded-full w-10 h-10 grid place-items-center">
+          <button className="ml-auto border-0 bg-white text-[#2C87EA] rounded-full w-10 h-10 grid place-items-center">
             <Phone size={22} />
           </button>
 

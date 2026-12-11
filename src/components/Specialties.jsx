@@ -49,7 +49,7 @@ function Specialties() {
 
       </div>
 
-      <div className="bg-[#182737] text-white rounded-[15px] px-2 py-[18px] flex justify-around text-center">
+      <div className="bg-[WHITE]  rounded-[15px] px-2 py-[18px] flex justify-around text-center">
 
         {specialties.map((item) => {
           const Icon = item.icon;

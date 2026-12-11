@@ -8,9 +8,9 @@ import BottomNav from './components/BottomNav';
 
 function App() {
   return (
-    <div className="min-h-screen flex justify-center items-center p-5 bg-[#afb0b3] max-[480px]:p-0">
+    <div className="min-h-screen flex justify-center items-center p-5 bg-[#B7BAC6] max-[480px]:p-0">
 
-      <div className="w-full max-w-[390px] h-[844px] bg-[#c4c4da] rounded-[30px] overflow-hidden relative shadow-[0_5px_25px_rgba(0,0,0,0.1)] max-[480px]:max-w-full max-[480px]:h-dvh max-[480px]:rounded-none">
+      <div className="w-full max-w-[390px] h-[844px] bg-[#F1F0F5] rounded-[30px] overflow-hidden relative shadow-[0_5px_25px_rgba(0,0,0,0.1)] max-[480px]:max-w-full max-[480px]:h-dvh max-[480px]:rounded-none">
 
         <Header />
 
@@ -28,7 +28,7 @@ function App() {
 
           <Specialties />
 
-          <Doctors />
+          { <Doctors /> }
 
         </main>
 

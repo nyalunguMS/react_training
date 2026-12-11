@@ -13,7 +13,7 @@ function SearchBar() {
         className="border-0 outline-none flex-1 min-w-0 text-sm"
       />
 
-      <button className="border-0 bg-[#f0f1f5] p-[9px] rounded-lg">
+      <button className="border-0 bg-[#F1F0F5] p-[9px] rounded-lg">
         <SlidersHorizontal size={21} />
       </button>
 
